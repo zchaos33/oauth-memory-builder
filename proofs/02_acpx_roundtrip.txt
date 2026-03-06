@@ -1,0 +1,7 @@
+# acpx roundtrip
+[client] initialize (running)
+
+[client] session/new (running)
+ACP link OK
+
+[done] end_turn

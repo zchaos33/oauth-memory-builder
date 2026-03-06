@@ -1,0 +1,6 @@
+# Local runtime artifacts
+*.log
+*.pid
+__pycache__/
+*.pyc
+.DS_Store

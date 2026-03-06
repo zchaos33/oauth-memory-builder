@@ -1,0 +1,14 @@
+# skill scaffold files (relative)
+skills/oauth-memory-builder/CHANGELOG.md
+skills/oauth-memory-builder/CONTRIBUTING.md
+skills/oauth-memory-builder/LICENSE
+skills/oauth-memory-builder/README.md
+skills/oauth-memory-builder/RELEASE_NOTES.md
+skills/oauth-memory-builder/SKILL.md
+skills/oauth-memory-builder/references/architecture.md
+skills/oauth-memory-builder/references/release-checklist.md
+skills/oauth-memory-builder/scripts/local_embed_server.py
+skills/oauth-memory-builder/scripts/no_api_semantic_search.py
+skills/oauth-memory-builder/scripts/probe_oauth_embeddings.sh
+skills/oauth-memory-builder/scripts/run_memory_e2e.sh
+skills/oauth-memory-builder/scripts/run_no_api_semantic_demo.sh

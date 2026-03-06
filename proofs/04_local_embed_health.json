@@ -1,0 +1,2 @@
+# local embed server health
+{"ok": true, "service": "local-embed-server", "dim": 512}

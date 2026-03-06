@@ -1,0 +1,5 @@
+# memory status (sanitized lines)
+Provider: openai (requested: openai)
+Model: local-hash-512
+Indexed: 19/19 files · 305 chunks
+Embeddings: ready

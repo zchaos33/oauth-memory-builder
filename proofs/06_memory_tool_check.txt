@@ -1,0 +1,6 @@
+# memory_search tool check
+query: user preferences safety rules
+provider: openai
+model: local-hash-512
+mode: hybrid
+results_count: 1
